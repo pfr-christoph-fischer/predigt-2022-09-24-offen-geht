@@ -8,9 +8,9 @@ series: Interkulturelle Woche 2022
 summary: "\"Offen geht\" -- zumindest, wenn Gott die Welt vollkommen verwandelt. Aber, was, wenn das nicht nur Zukunftshoffnung ist? Vielleicht \"geht\" -- mit Gottes Hilfe -- \"offen\" ja schon heute."
 source: pfarrplaner
 source_id: "307@www.pfarrplaner.de"
-cover: cover.jpg
+cover: offen-geht.jpg
 cover_alt: "Titelbild zur Predigt \"Offen geht\"."
-audio: audio.mp3
+audio: offen-geht.mp3
 audio_duration: "15:12"
 legacy_id: 307
 events:
